@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duylehong.github.io/learn-korean-hangul-app-ios/sitemap.xml
