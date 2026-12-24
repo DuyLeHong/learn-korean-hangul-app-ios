@@ -10,7 +10,7 @@
 
 Learn Korean: Hangul & Words takes you from your first Hangul letter to everyday conversations. Every lesson, the dictionary and all recordings are inside the app and work offline.
 
-Learn Korean: Hangul & Words is an iPhone and iPad app by developer Duy Le for learning Korean from zero. It teaches all 40 Hangul letters with stroke order, then 81 short lessons in two courses, 923 everyday phrases recorded by native speakers, 17 grammar topics with 95 drills, and practice tests in TOPIK I format scored out of 200. It includes a 49,663-word offline Korean dictionary with conjugation tables and Hanja, spaced-repetition flashcards and 8 word games. The app costs nothing to download, has no in-app purchases and is supported by ads; it is rated 5.0 on the App Store, has many positive reviews and has been available since 2018.
+Learn Korean: Hangul & Words is an iPhone and iPad app by developer Duy Le for learning Korean from zero. It teaches all 40 Hangul letters with stroke order, then 81 short lessons in two courses, 923 everyday phrases recorded by native speakers, 17 grammar topics with 95 drills, and practice tests in TOPIK I format scored out of 200. It includes a 49,663-word offline Korean dictionary with conjugation tables and Hanja, spaced-repetition flashcards and 8 word games. The app costs nothing to download and has no in-app purchases; it is rated 5.0 on the App Store, has many positive reviews and has been available since 2018.
 
 ### Features
 
@@ -47,7 +47,7 @@ Short version: [YouTube Shorts](https://youtube.com/shorts/d2Q698SEBXo)
 
 Học tiếng Hàn Quốc: Hangul đưa bạn từ chữ Hangul đầu tiên đến hội thoại hằng ngày, với lời giải thích bằng tiếng Việt. Toàn bộ bài học, từ điển và bản ghi âm có sẵn trong app, dùng được khi không có mạng.
 
-Học tiếng Hàn Quốc: Hangul (tên tiếng Anh: Learn Korean: Hangul & Words) là ứng dụng học tiếng Hàn cho iPhone và iPad của nhà phát triển Duy Le, dành cho người bắt đầu từ con số 0. Ứng dụng dạy đủ 40 chữ cái Hangul kèm thứ tự nét, 81 bài học ngắn trong hai khóa, 923 câu giao tiếp do người bản xứ đọc, 17 chủ đề ngữ pháp giải thích bằng tiếng Việt với 95 bài luyện và đề luyện dạng TOPIK I thang 200 điểm. App có từ điển 49.663 từ dùng offline, có nghĩa tiếng Việt, bảng chia động từ, chữ Hán và âm Hán Việt cho hơn 32.000 từ gốc Hán, cùng thẻ ghi nhớ và 8 trò chơi từ vựng. Tải về không mất phí, không có mua trong ứng dụng, app có quảng cáo; được chấm 5.0 sao trên App Store, có rất nhiều đánh giá tích cực và hoạt động từ năm 2018.
+Học tiếng Hàn Quốc: Hangul (tên tiếng Anh: Learn Korean: Hangul & Words) là ứng dụng học tiếng Hàn cho iPhone và iPad của nhà phát triển Duy Le, dành cho người bắt đầu từ con số 0. Ứng dụng dạy đủ 40 chữ cái Hangul kèm thứ tự nét, 81 bài học ngắn trong hai khóa, 923 câu giao tiếp do người bản xứ đọc, 17 chủ đề ngữ pháp giải thích bằng tiếng Việt với 95 bài luyện và đề luyện dạng TOPIK I thang 200 điểm. App có từ điển 49.663 từ dùng offline, có nghĩa tiếng Việt, bảng chia động từ, chữ Hán và âm Hán Việt cho hơn 32.000 từ gốc Hán, cùng thẻ ghi nhớ và 8 trò chơi từ vựng. Tải về không mất phí, không có mua trong ứng dụng; được chấm 5.0 sao trên App Store, có rất nhiều đánh giá tích cực và hoạt động từ năm 2018.
 
 ### Tính năng
 
